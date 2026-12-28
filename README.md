@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="AI engineering — systems, agents and retrieval" />
+<img src="assets/hero.webp" width="100%" alt="AI neural network, code interface and layered intelligence visual" />
 
 <br/>
 

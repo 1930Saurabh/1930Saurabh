@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050505"/><stop offset=".5" stop-color="#030a06"/><stop offset="1" stop-color="#080303"/></linearGradient>
+ <linearGradient id="edge" x2="1"><stop stop-color="#a40018"/><stop offset=".22" stop-color="#e21c35" stop-opacity=".55"/><stop offset=".5" stop-color="#00e887" stop-opacity=".18"/><stop offset=".78" stop-color="#e21c35" stop-opacity=".55"/><stop offset="1" stop-color="#a40018"/></linearGradient>
+ <radialGradient id="greenGlow"><stop stop-color="#00ed86" stop-opacity=".26"/><stop offset="1" stop-color="#00ed86" stop-opacity="0"/></radialGradient>
+ <radialGradient id="redGlow"><stop stop-color="#a90020" stop-opacity=".28"/><stop offset="1" stop-color="#a90020" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#245238" stroke-width=".7" opacity=".38"/></pattern>
+</defs>
+<rect width="1200" height="400" rx="18" fill="url(#bg)"/><rect width="1200" height="400" rx="18" fill="url(#grid)"/>
+<ellipse cx="600" cy="190" rx="300" ry="240" fill="url(#greenGlow)"/><ellipse cx="0" cy="200" rx="300" ry="260" fill="url(#redGlow)"/><ellipse cx="1200" cy="200" rx="300" ry="260" fill="url(#redGlow)"/>
+<g fill="none" stroke="#26e98d" opacity=".72"><path d="M600 44L720 88 780 190 720 292 600 346 480 292 420 190 480 88Z" opacity=".28"/><path d="M600 44V346M420 190H780M480 88L720 292M720 88L480 292" opacity=".5"/><circle cx="600" cy="190" r="118" stroke-width="1.6"/><circle cx="600" cy="190" r="82" stroke-width="1" stroke-dasharray="3 8"/><circle cx="600" cy="190" r="34" stroke-width="2"/></g>
+<g fill="#a4ffbd"><circle cx="600" cy="44" r="4"/><circle cx="720" cy="88" r="4"/><circle cx="780" cy="190" r="4"/><circle cx="720" cy="292" r="4"/><circle cx="600" cy="346" r="4"/><circle cx="480" cy="292" r="4"/><circle cx="420" cy="190" r="4"/><circle cx="480" cy="88" r="4"/></g>
+<g fill="none" stroke="url(#edge)" stroke-width="2"><path d="M0 160C140 65 230 320 390 205S650 75 810 205 1050 325 1200 130"/><path d="M0 190C140 95 230 350 390 235S650 105 810 235 1050 355 1200 160" opacity=".7"/></g>
+<g fill="none" stroke="#21d981" stroke-width="1.2" opacity=".35"><path d="M0 178C140 83 230 338 390 223S650 93 810 223 1050 343 1200 148"/><path d="M0 205C140 110 230 365 390 250S650 120 810 250 1050 370 1200 175"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="70" y="92" fill="#8bf8aa" font-size="13" letter-spacing="4">AI ENGINEERING / PORTFOLIO</text><text x="68" y="166" fill="#f0fff5" font-size="58" font-weight="700" letter-spacing="-2">Building</text><text x="68" y="226" fill="#9bffb0" font-size="58" font-weight="700" letter-spacing="-2">intelligent systems.</text><text x="72" y="270" fill="#a2b8aa" font-size="16" letter-spacing="1.3">LLMs / RAG / AGENTS / MCP / EVALUATION</text><text x="72" y="350" fill="#8c3442" font-size="11" letter-spacing="3">1930SAURABH</text><text x="1128" y="350" fill="#8c3442" font-size="11" text-anchor="end" letter-spacing="2">SYSTEMS OVER HYPE</text></g>
+<rect x="1" y="1" width="1198" height="398" rx="17" fill="none" stroke="#6d1d2b" stroke-opacity=".75"/>
+</svg>
