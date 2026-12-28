@@ -62,6 +62,6 @@ Python · FastAPI · Pydantic · Streamlit · Docker · GitHub Actions
 
 <img src="assets/h-connect.svg" width="100%" alt="Connect" />
 
-[All projects](https://github.com/1930Saurabh?tab=repositories)
+[**LinkedIn**](https://www.linkedin.com/in/saurabh-sinha-40278b1aa/) · [All projects](https://github.com/1930Saurabh?tab=repositories)
 
 </div>
