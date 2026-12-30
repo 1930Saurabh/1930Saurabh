@@ -13,9 +13,8 @@ and I care about showing how well they work, including when something doesn't.
 
 <a href="https://github.com/1930Saurabh/secure-agentic-rag"><img src="assets/p-rag.svg" width="100%" alt="Secure Agentic RAG" /></a>
 
-Question answering over NIST security documents with PII and prompt-injection checks.<br/>
+Question answering over documents with PII and prompt-injection checks.<br/>
 Hybrid search reached **0.88 recall@5**, against 0.75 for dense search alone (25 answerable questions).<br/>
-Both local rerankers I tested made results worse, so reranking is off by default.
 
 [Code](https://github.com/1930Saurabh/secure-agentic-rag) · [Benchmarks](https://github.com/1930Saurabh/secure-agentic-rag/blob/HEAD/docs/benchmarks.md)
 
